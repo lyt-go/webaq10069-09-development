@@ -16,6 +16,7 @@ export const MODULES: ModuleMeta[] = [
   },
   {
     key: "split",
+    panels: ["split-trial"],
     name: "拆分策略",
     entity: "拆分策略",
     desc: "核对策略名称与产出数量后执行确认策略。",
@@ -112,6 +113,7 @@ export const MODULES: ModuleMeta[] = [
   },
   {
     key: "cycled",
+    panels: ["cycled-closure"],
     name: "循环依赖",
     entity: "循环依赖",
     desc: "核对起始模块与循环路径后执行确认循环。",

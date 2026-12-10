@@ -10,6 +10,8 @@ export type EntryRow = {
 
 export type ModuleMeta = {
   key: string
+  /** 工作台在该模块下方额外挂载的面板（例如生产闭环核对、生产试验）。 */
+  panels?: string[]
   name: string
   entity: string
   desc: string

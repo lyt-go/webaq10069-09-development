@@ -108,6 +108,9 @@
       <span>共 {{ total }} 条{{ meta.name }}记录</span>
       <span v-if="errorMessage" class="error-text">{{ errorMessage }}</span>
     </footer>
+
+    <CycledClosurePanel v-if="meta.panels?.includes('cycled-closure')" />
+    <SplitTrialPanel v-if="meta.panels?.includes('split-trial')" />
   </section>
 </template>
 
@@ -126,6 +129,8 @@ import {
   exportAllToJSON,
 } from '@/api/local-service'
 import { domainFor } from '@/domain'
+import CycledClosurePanel from '@/views/CycledClosurePanel.vue'
+import SplitTrialPanel from '@/views/SplitTrialPanel.vue'
 import { listRows } from '@/data/local-store'
 import type { EntryRow } from '@/data/types'
 

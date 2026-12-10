@@ -266,3 +266,31 @@ h2 {
 .health-bad { color: #ef4444; }
 /* 批量操作按钮 */
 .page-actions .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* ===== 生产闭环核对 / 生产试验 ===== */
+.closure-field { min-width: 220px; flex: 1 1 260px; }
+.closure-panel { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin: 12px 0; }
+.closure-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 10px; }
+.closure-badge { display: inline-block; border-radius: 999px; padding: 2px 10px; margin-right: 8px; font-size: 12px; }
+.badge-ok { background: #dcefdc; color: #166534; }
+.badge-warn { background: #fbe9c9; color: #92400e; }
+.closure-title { display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--muted); }
+.closure-path { margin: 8px 0 14px; padding-left: 20px; }
+.closure-path li { font-size: 12px; margin: 3px 0; }
+.path-tag { margin-left: 6px; font-size: 11px; color: var(--brand); }
+.closure-path.mini { padding-left: 18px; }
+.mini th, .mini td { padding: 6px 8px; font-size: 12px; }
+.missing-title { color: #b45309; }
+.missing-list li { font-size: 12px; color: #92400e; margin: 3px 0; }
+.closure-artifacts { margin-top: 14px; }
+.trial-block { margin: 18px 0; }
+.block-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+.block-head h3 { margin: 0; }
+.ok-text { color: #166534; font-weight: 600; }
+.trial-start .row { margin: 8px 0; }
+.trial-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.trial-card-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.trial-actions { gap: 8px; margin: 10px 0; }
+.evidence-list li { font-size: 12px; margin: 4px 0; }
+.review-box { background: #f7faf8; border: 1px dashed var(--border); border-radius: 8px; padding: 10px 12px; margin: 10px 0; font-size: 12px; }
+.hint-text { color: #92400e; font-size: 13px; margin: 6px 0 0; }

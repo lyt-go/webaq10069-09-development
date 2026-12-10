@@ -4,6 +4,8 @@ import vue from '@vitejs/plugin-vue'
 
 // 各页面从本地数据服务读取记录，入口位于 src/api/local-service.ts。
 export default defineConfig({
+  // 相对 base：dev、生产预览、子路径/静态托管的图册都按同一套地址取脚本与动态分片。
+  base: './',
   plugins: [vue()],
   resolve: {
     alias: {
